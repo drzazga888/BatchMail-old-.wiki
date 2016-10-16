@@ -11,7 +11,7 @@ Returns:
     "section": 3,
     "created_at": "YYYY-mm-dd HH:mm:ss",
     "updated_at": "YYYY-mm-dd HH:mm:ss"
-}, ...]
+}, "..."]
 ```
 ## POST /api/project/
 
