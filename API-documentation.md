@@ -3,14 +3,14 @@ API can be accesses via `/api`. You must provided Google Token ID to the `Author
 ## GET /api/project/
 
 Returns:
-`[{
-    "id": INT,
-    "name": STRING
-    "google_doc_id": STRING.
-    "section": INT,
-    "created_at": STRING.
-    "updated_at": STRING
-}, ...]`
+    `[{
+        "id": INT,
+        "name": STRING
+        "google_doc_id": STRING.
+        "section": INT,
+        "created_at": STRING.
+        "updated_at": STRING
+    }, ...]`
 
 ## POST /api/project/
 
@@ -20,6 +20,6 @@ Parameters:
 - section
 
 Returns:
-`{
-    "status": "ok"
-}`
+    `{
+        "status": "ok"
+    }`
