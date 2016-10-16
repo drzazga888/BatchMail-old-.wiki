@@ -1,5 +1,3 @@
-# API documentation
-
 API can be accesses via `/api`. You must provided Google Token ID to the `Authorization` header. Otherwise you will get a 401 Error - Unauthorized. This is only JSON api.
 
 ## GET /api/project/
