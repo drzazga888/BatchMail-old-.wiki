@@ -3,15 +3,16 @@ API can be accesses via `/api`. You must provided Google Token ID to the `Author
 ## GET /api/project/
 
 Returns:
-    `[{
-        "id": INT,
-        "name": STRING
-        "google_doc_id": STRING.
-        "section": INT,
-        "created_at": STRING.
-        "updated_at": STRING
-    }, ...]`
-
+```json
+[{
+    "id": 23,
+    "name": "Project name",
+    "google_doc_id": "Google Doc ID",
+    "section": 3,
+    "created_at": "YYYY-mm-dd HH:mm:ss",
+    "updated_at": "YYYY-mm-dd HH:mm:ss"
+}, ...]
+```
 ## POST /api/project/
 
 Parameters:
@@ -20,6 +21,8 @@ Parameters:
 - section
 
 Returns:
-    `{
-        "status": "ok"
-    }`
+```json
+{
+    "status": "ok"
+}
+```
