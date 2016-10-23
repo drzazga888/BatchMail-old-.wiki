@@ -1,28 +1,60 @@
-API can be accesses via `/api`. You must provided Google Token ID to the `Authorization` header. Otherwise you will get a 401 Error - Unauthorized. This is only JSON api.
+# Headers
 
-## GET /api/project/
+* `Accept: application/json`
+* `Authorization: GOOGLE_ACCESS_TOKEN_JSON`
 
-Returns:
+# Routes
+
+## `GET /api/project/`
+
+### Returns
 ```json
 [{
-    "id": 23,
-    "name": "Project name",
-    "google_doc_id": "Google Doc ID",
-    "section": 3,
-    "created_at": "YYYY-mm-dd HH:mm:ss",
-    "updated_at": "YYYY-mm-dd HH:mm:ss"
-}, "..."]
+  "id": "INT",
+  "name": "STRING",
+  "created_at": "STRING",
+  "updated_at": "STRING",
+  "template_name": "STRING",
+  "bookmark_name": "STRING"
+}]
 ```
-## POST /api/project/
 
-Parameters:
-- name
-- google_doc_id
-- section
+## `GET /api/project/{project_id}/`
+## `POST /api/project/`
+## `GET /api/template/`
 
-Returns:
+### Returns
+```json
+[{
+  "id": "STRING",
+  "name": "STRING",
+}]
+```
+
+## `GET /api/template/{document_id}/`
+
+### Returns
+```json
+[{
+  "id": "STRING",
+  "name": "STRING",
+}]
+```
+
+## `GET /api/template/{document_id}/{bookmark_id}/`
+
+### Returns
+`"cc"`, `"to"` and `"subject"` may be not returned
 ```json
 {
-    "status": "ok"
+  "name": "STRING",
+  "subject": "STRING",
+  "to": [
+    "STRING"
+  ],
+  "cc": [
+    "STRING"
+  ],
+  "body": "STRING"
 }
 ```
