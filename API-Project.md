@@ -24,9 +24,9 @@
   "template_name": "STRING",
   "bookmark_id": "STRING",
   "bookmark_name": "STRING",
-  "replacements": [
+  "replacements": {
     "STRING": "STRING"
-  ],
+  },
   "recipients": [
     "RECIPIENT_ID"
   ]
