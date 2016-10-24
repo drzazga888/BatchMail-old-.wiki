@@ -34,6 +34,6 @@
 ```
 
 ## `POST /api/project/`
-## `POST /api/project/{project_id}/?action=send`
+## `GET /api/project/{project_id}/send`
 ## `PUT /api/project/{project_id}/`
 ## `DELETE /api/project/{project_id}/`
