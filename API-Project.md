@@ -31,6 +31,7 @@
     "RECIPIENT_ID"
   ]
 }]
+```
 
 ## `POST /api/project/`
 ## `POST /api/project/{project_id}/?action=send`
