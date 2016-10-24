@@ -20,16 +20,27 @@
   "name": "STRING",
   "created_at": "STRING",
   "updated_at": "STRING",
-  "template_id": "STRING",
-  "template_name": "STRING",
-  "bookmark_id": "STRING",
-  "bookmark_name": "STRING",
-  "replacements": {
-    "STRING": "STRING"
+  "template": {
+    "id": "STRING",
+    "name": "STRING",
+    "bookmark": {
+        "id": "STRING",
+        "name": "STRING"
+    }
   },
-  "recipients": [
-    "RECIPIENT_ID"
-  ]
+  "replacements": {
+    "global": {
+      "STRING": "STRING"
+    },
+    "email": {
+      "TODO"
+    }
+  },
+  "email-replacements"
+  "recipients": [{
+    "email": "STRING",
+    "name": "STRING"
+  }]
 }
 ```
 
