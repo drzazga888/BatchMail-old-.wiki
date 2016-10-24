@@ -21,6 +21,9 @@
 
 ## `GET /api/project/{project_id}/`
 ## `POST /api/project/`
+## `POST /api/project/{project_id}/?action=send`
+## `PUT /api/project/{project_id}/`
+## `DELETE /api/project/{project_id}/`
 ## `GET /api/template/`
 
 ### Returns
@@ -58,3 +61,15 @@
   "body": "STRING"
 }
 ```
+
+## `GET /api/saved-replacement/`
+## `POST /api/saved-replacement/`
+## `PUT /api/saved-replacement/{id}/`
+## `DELETE /api/saved-replacement/{id}/`
+## `GET /api/sent-project/`
+## `GET /api/sent-project/{id}/`
+## `DELETE /api/sent-project/{id}/`
+## `GET /api/email/`
+## `POST /api/email/`
+## `PUT /api/email/{id}/`
+## `DELETE /api/email/{id}/`
