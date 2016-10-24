@@ -16,7 +16,7 @@
 
 ### Returns
 ```json
-[{
+{
   "name": "STRING",
   "created_at": "STRING",
   "updated_at": "STRING",
@@ -30,7 +30,7 @@
   "recipients": [
     "RECIPIENT_ID"
   ]
-}]
+}
 ```
 
 ## `POST /api/project/`
