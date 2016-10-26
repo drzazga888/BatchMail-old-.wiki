@@ -21,7 +21,7 @@
 ## `GET /api/template/{document_id}/{bookmark_id}/`
 
 ### Returns
-`"cc"`, `"to"` and `"subject"` may be not returned
+`"cc"`, `"to"`, `"meta"` and `"subject"` may be not returned
 ```json
 {
   "name": "STRING",
@@ -32,6 +32,7 @@
   "cc": [
     "STRING"
   ],
-  "body": "STRING"
+  "body": "STRING",
+  "meta": "STRING"
 }
 ```
