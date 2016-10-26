@@ -21,26 +21,30 @@
   "created_at": "STRING",
   "updated_at": "STRING",
   "template": {
-    "id": "STRING",
+    "document_id": "STRING",
     "name": "STRING",
-    "bookmark": {
-        "id": "STRING",
-        "name": "STRING"
-    }
+    "section": {
+      "bookmark_id": "STRING",
+      "name": "STRING"
+    },
+    "subject": "STRING",
+    "body": "STRING",
+    "to": [
+      "STRING"
+    ],
+    "cc": [
+      "STRING"
+    ],
+    "meta": "STRING"
   },
   "replacements": {
     "global": {
-      "STRING": "STRING"
+      "KEY": "VALUE"
     },
     "email": {
-      "TODO"
+      "KEY": "RECIPIENT_EMAIL"
     }
-  },
-  "email-replacements"
-  "recipients": [{
-    "email": "STRING",
-    "name": "STRING"
-  }]
+  }
 }
 ```
 
