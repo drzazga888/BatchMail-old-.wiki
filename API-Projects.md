@@ -1,4 +1,4 @@
-## `GET /api/project/`
+## `GET /api/projects/`
 
 ### Returns
 ```json
@@ -12,7 +12,7 @@
 }]
 ```
 
-## `GET /api/project/{project_id}/`
+## `GET /api/projects/{project_id}/`
 
 ### Returns
 ```json
@@ -51,7 +51,7 @@
 }
 ```
 
-## `POST /api/project/`
-## `GET /api/project/{project_id}/send/`
-## `PUT /api/project/{project_id}/`
-## `DELETE /api/project/{project_id}/`
+## `POST /api/projects/`
+## `GET /api/projects/{project_id}/send/`
+## `PUT /api/projects/{project_id}/`
+## `DELETE /api/projects/{project_id}/`
