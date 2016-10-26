@@ -41,7 +41,10 @@
     "global": {
       "KEY": "VALUE"
     },
-    "email": {
+    "recipient_email": {
+      "KEY": "RECIPIENT_EMAIL"
+    },
+    "recipient_name": {
       "KEY": "RECIPIENT_EMAIL"
     }
   }
