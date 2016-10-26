@@ -42,7 +42,7 @@
       "KEY": "VALUE"
     },
     "email": {
-      "KEY": "RECIPIENT_EMAIL"
+      "KEY": "RECIPIENT_RESOURCE"
     }
   }
 }
