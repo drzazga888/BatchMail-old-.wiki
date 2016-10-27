@@ -87,5 +87,18 @@
 ```
 
 ## `GET /api/projects/{project_id}/send/`
+
+### Returns
+
+* `201 CREATED` - if emails have been sent
+* `400 BAD REQUEST` - if error occurs
+
+```json
+{
+  "code": "INTEGER",
+  "message": "STRING"
+}
+```
+
 ## `PUT /api/projects/{project_id}/`
 ## `DELETE /api/projects/{project_id}/`
