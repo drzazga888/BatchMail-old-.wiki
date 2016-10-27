@@ -1,4 +1,4 @@
-## `GET /api/template/`
+## `GET /api/templates/`
 
 ### Returns
 ```json
@@ -8,7 +8,7 @@
 }]
 ```
 
-## `GET /api/template/{document_id}/`
+## `GET /api/templates/{document_id}/`
 
 ### Returns
 ```json
@@ -18,7 +18,7 @@
 }]
 ```
 
-## `GET /api/template/{document_id}/{bookmark_id}/`
+## `GET /api/templates/{document_id}/{bookmark_id}/`
 
 ### Returns
 `"cc"`, `"to"`, `"meta"` and `"subject"` may be not returned
