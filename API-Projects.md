@@ -67,6 +67,25 @@
 }
 ```
 
+### Returns
+
+* 201 CREATED - if resource was successfully created
+
+```json
+{
+  "id": "INTEGER"
+}
+```
+
+* 400 BAD REQUEST - if error occurs
+
+```json
+{
+  "code": "INTEGER",
+  "message": "STRING"
+}
+```
+
 ## `GET /api/projects/{project_id}/send/`
 ## `PUT /api/projects/{project_id}/`
 ## `DELETE /api/projects/{project_id}/`
