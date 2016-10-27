@@ -52,6 +52,21 @@
 ```
 
 ## `POST /api/projects/`
+
+### Parameters
+
+`"template"` is not necessary. If provided `"document_id"` cannot be empty but `"bookmark_id"` may be ommited.
+
+```json
+{
+  "name": "STRING",
+  "template": {
+    "document_id": "STRING",
+    "bookmark_id": "STRING"
+  }
+}
+```
+
 ## `GET /api/projects/{project_id}/send/`
 ## `PUT /api/projects/{project_id}/`
 ## `DELETE /api/projects/{project_id}/`
