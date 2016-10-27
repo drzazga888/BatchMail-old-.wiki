@@ -9,5 +9,5 @@
 ```
 
 ## `POST /api/recipients/`
-## `PUT /api/recipients/{id}/`
-## `DELETE /api/recipients/{id}/`
+## `PUT /api/recipients/{email}/`
+## `DELETE /api/recipients/{email}/`
