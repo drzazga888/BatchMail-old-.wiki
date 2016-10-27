@@ -1,3 +1,9 @@
+## Headers
+
 * `Accept: application/json`
 * `Content-Type: application/json`
 * `Authorization: GOOGLE_ACCESS_TOKEN_JSON`
+
+## Authorization
+
+* You must send Access Token via Authorization header. If access token is not provided or is invalid then 401 Unauthorized code is returned
