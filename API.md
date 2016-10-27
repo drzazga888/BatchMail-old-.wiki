@@ -6,4 +6,4 @@
 
 ## Authorization
 
-* You must send Access Token via Authorization header. If access token is not provided or is invalid then 401 Unauthorized code is returned
+* You must send Access Token via `Authorization` header. If access token is not provided or is invalid then `401 Unauthorized` code is returned
