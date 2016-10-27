@@ -54,9 +54,7 @@
 ## `POST /api/projects/`
 
 ### Parameters
-
 `"template"` is not necessary. If provided `"document_id"` cannot be empty but `"bookmark_id"` may be ommited.
-
 ```json
 {
   "name": "STRING",
@@ -70,15 +68,12 @@
 ### Returns
 
 * `201 CREATED` - if resource was successfully created
-
 ```json
 {
   "id": "INTEGER"
 }
 ```
-
 * `400 BAD REQUEST` - if error occurs
-
 ```json
 {
   "code": "INTEGER",
@@ -89,10 +84,8 @@
 ## `GET /api/projects/{project_id}/send/`
 
 ### Returns
-
 * `204 NO CONTENT` - if emails have been sent
 * `400 BAD REQUEST` - if error occurs
-
 ```json
 {
   "code": "INTEGER",
@@ -103,7 +96,6 @@
 ## `PUT /api/projects/{project_id}/`
 
 ### Parameters
-
 ```json
 {
   "name": "STRING",
@@ -141,26 +133,23 @@
 ```
 
 ### Returns
-
 * `204 NO CONTENT` - data has been updated
 * `400 BAD REQUEST` - if error occurs
-
 ```json
 {
   "code": "INTEGER",
   "message": "STRING"
 }
+```
 
 ## `DELETE /api/projects/{project_id}/`
 
-
 ### Returns
-
 * `204 NO CONTENT` - resource has been deleted
 * `400 BAD REQUEST` - if error occurs
-
 ```json
 {
   "code": "INTEGER",
   "message": "STRING"
 }
+```
