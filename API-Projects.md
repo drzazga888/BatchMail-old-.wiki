@@ -69,7 +69,7 @@
 
 ### Returns
 
-* 201 CREATED - if resource was successfully created
+* `201 CREATED` - if resource was successfully created
 
 ```json
 {
@@ -77,7 +77,7 @@
 }
 ```
 
-* 400 BAD REQUEST - if error occurs
+* `400 BAD REQUEST` - if error occurs
 
 ```json
 {
