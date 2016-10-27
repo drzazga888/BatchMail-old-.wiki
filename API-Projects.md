@@ -7,8 +7,10 @@
   "name": "STRING",
   "created_at": "STRING",
   "updated_at": "STRING",
-  "template_name": "STRING",
-  "bookmark_name": "STRING"
+  "template": {
+    "document_name": "STRING",
+    "bookmark_name": "STRING"
+  }
 }]
 ```
 
