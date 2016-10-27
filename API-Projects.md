@@ -90,7 +90,7 @@
 
 ### Returns
 
-* `201 CREATED` - if emails have been sent
+* `204 NO CONTENT` - if emails have been sent
 * `400 BAD REQUEST` - if error occurs
 
 ```json
@@ -101,4 +101,66 @@
 ```
 
 ## `PUT /api/projects/{project_id}/`
+
+### Parameters
+
+```json
+{
+  "name": "STRING",
+  "created_at": "STRING",
+  "updated_at": "STRING",
+  "template": {
+    "document_id": "STRING",
+    "name": "STRING",
+    "section": {
+      "bookmark_id": "STRING",
+      "name": "STRING"
+    },
+    "subject": "STRING",
+    "body": "STRING",
+    "to": [
+      "STRING"
+    ],
+    "cc": [
+      "STRING"
+    ],
+    "meta": "STRING"
+  },
+  "replacements": {
+    "global": {
+      "KEY": "VALUE"
+    },
+    "recipient_email": {
+      "KEY": "RECIPIENT_EMAIL"
+    },
+    "recipient_name": {
+      "KEY": "RECIPIENT_EMAIL"
+    }
+  }
+}
+```
+
+### Returns
+
+* `204 NO CONTENT` - data has been updated
+* `400 BAD REQUEST` - if error occurs
+
+```json
+{
+  "code": "INTEGER",
+  "message": "STRING"
+}
+
 ## `DELETE /api/projects/{project_id}/`
+
+
+### Returns
+
+* `204 NO CONTENT` - resource has been deleted
+* `400 BAD REQUEST` - if error occurs
+
+```json
+{
+  "code": "INTEGER",
+  "message": "STRING"
+}
