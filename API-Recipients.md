@@ -3,7 +3,8 @@
 ### Returns
 ```json
 [{
-  "EMAIL": "FULL NAME"
+  "email": "STRING",
+  "name": "STRING"
 }]
 ```
 
