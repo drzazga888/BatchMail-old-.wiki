@@ -2,6 +2,7 @@
 
 * `Accept: application/json`
 * `Content-Type: application/json`
+* `Cache-Control: no-cache`
 * `Authorization: GOOGLE_ACCESS_TOKEN_JSON`
 
 ## Authorization
