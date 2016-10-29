@@ -1,4 +1,6 @@
-## Headers
+This API is based on REST with JSON responses.
+
+## HTTP Headers
 
 * `Accept: application/json`
 * `Content-Type: application/json`
