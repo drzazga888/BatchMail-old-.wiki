@@ -11,3 +11,4 @@
 ## GET
 
 * if everything is ok than you will receive `200 OK` code
+* if resource is not found than you'll receive `404 NOT FOUND` code
