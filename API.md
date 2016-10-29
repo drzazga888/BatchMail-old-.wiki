@@ -22,3 +22,7 @@ Still trying to find the better way to handle this. Maybe I should read a bit mo
 
 * if everything is ok than you will receive `200 OK` code
 * if resource is not found than you'll receive `404 NOT FOUND` code
+
+## How about safety?
+
+To be honest, HTTPS is not used. I'm thinking about OpenSSL.
