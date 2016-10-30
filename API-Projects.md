@@ -36,7 +36,8 @@
     "to": [
       "STRING"
     ],
-    "subject": "STRING"
+    "subject": "STRING",
+    "meta": "..."
   },
   "recipients": [
     {
