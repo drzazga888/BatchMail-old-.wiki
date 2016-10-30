@@ -19,37 +19,52 @@
 ### Returns
 ```json
 {
-  "name": "STRING",
-  "created_at": "STRING",
-  "updated_at": "STRING",
+  "name": "PROJECT_NAME",
+  "user_id": "STRING",
+  "created_at": "2016-10-30 12:32:12",
+  "updated_at": "2016-10-30 12:32:12",
   "template": {
-    "document_id": "STRING",
-    "name": "STRING",
-    "section": {
-      "bookmark_id": "STRING",
-      "name": "STRING"
+    "bookmark": {
+      "name": "STRING",
+      "id": "STRING"
     },
-    "subject": "STRING",
+    "document": {
+      "name": "STRING",
+      "id": "STRING"
+    },
     "body": "STRING",
     "to": [
       "STRING"
     ],
-    "cc": [
-      "STRING"
-    ],
-    "meta": "STRING"
+    "subject": "STRING"
   },
-  "replacements": {
-    "global": {
-      "KEY": "VALUE"
-    },
-    "recipient_email": {
-      "KEY": "RECIPIENT_EMAIL"
-    },
-    "recipient_name": {
-      "KEY": "RECIPIENT_EMAIL"
+  "recipients": [
+    {
+      "recipient": {
+        "email": "recipient1@email.com",
+        "name": "RECIPIENT_1_NAME"
+      }
     }
-  }
+  ],
+  "replacements": [
+    {
+      "search": "KEY_1",
+      "replacementable_type": "normal",
+      "replacementable": {
+        "replace_to": "VALUE_1"
+      }
+    },
+    {
+      "search": "KEY_2",
+      "replacementable_type": "recipient_email",
+      "replacementable": []
+    },
+    {
+      "search": "KEY_3",
+      "replacementable_type": "recipient_name",
+      "replacementable": []
+    }
+  ]
 }
 ```
 
